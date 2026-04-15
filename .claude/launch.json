@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Next.js Dev",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd kasparro-track5 && pnpm dev"],
+      "port": 3000,
+      "autoPort": true
+    }
+  ]
+}
